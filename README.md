@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/5fc39858-03d3-42ae-85d2-addbd3c1195e" width="200" alt="MENTARI Logo">
+  <img src="https://github.com/user-attachments/assets/a7fbb2d0-dd34-4e23-882b-a473c613c69b" width="200" alt="MENTARI Logo">
   
   # MENTARI ASSISTANT
   ### *Manajemen Terpadu Pembelajaran Daring*
@@ -16,7 +16,7 @@
 **MENTARI ASSISTANT** hadir sebagai ekstensi browser yang memperkaya platform ini dengan berbagai fitur tambahan untuk memaksimalkan produktivitas dalam pembelajaran daring.
 
 <div align="center">
-  <img width="1920" height="887" alt="{9292697D-E7C6-449D-839F-CCAC2C95D736}" src="https://github.com/user-attachments/assets/a7fbb2d0-dd34-4e23-882b-a473c613c69b" />
+  <img width="1920" height="887" alt="{9292697D-E7C6-449D-839F-CCAC2C95D736}" src="https://github.com/user-attachments/assets/5fc39858-03d3-42ae-85d2-addbd3c1195e" />
 </div>
 
 ## 📦 Download
