@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a7fbb2d0-dd34-4e23-882b-a473c613c69b" width="200" alt="MENTARI Logo">
+  <img src="https://github.com/user-attachments/assets/a7fbb2d0-dd34-4e23-882b-a473c613c69b" width="200" alt="mentari Logo">
   
   # MENTARI ASSISTANT
   ### *Manajemen Terpadu Pembelajaran Daring*
@@ -21,8 +21,8 @@
 
 ## 📦 Download
 <p align="center">
-   <a href="https://github.com/KlynJ75/Mentari-assistant/releases/download/v2.0.0/Mentari-assistant-v2.0.0.zip" style="display: block; width: 60%;">
-    <img src="https://img.shields.io/badge/⬇%20Download-Mentari%20Assistant%20v2.0.0-00C853?style=for-the-badge&logo=github&logoColor=white"/>
+   <a href="https://github.com/KlynJ75/mentari-assistant/releases/download/v2.0.0/mentari-assistant-v2.0.0.zip" style="display: block; width: 60%;">
+    <img src="https://img.shields.io/badge/⬇%20Download-mentari%20Assistant%20v2.0.0-00C853?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -47,8 +47,8 @@
 4️. Pilih "Extensions"
 5️. Aktifkan "Developer Mode"
 6️. Klik "+ (from .zip/.crx/.user.js)"
-7️. Pilih file Mentari od.zip
-8️. Refresh halaman MENTARI 
+7️. Pilih file mentari od.zip
+8️. Refresh halaman mentari 
 ```
 
 ## FAQ
